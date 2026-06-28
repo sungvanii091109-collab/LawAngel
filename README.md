@@ -1,2 +1,0 @@
-# LawAngel
-AI legal assistant
